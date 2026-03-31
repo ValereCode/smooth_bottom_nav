@@ -78,7 +78,7 @@ class _BadgeBubble extends StatelessWidget {
         color: backgroundColor,
         borderRadius: BorderRadius.circular(10),
         border: Border.all(
-          color: Colors.black.withOpacity(0.15),
+          color: Colors.black.withValues(alpha: 0.15),
           width: 1,
         ),
       ),

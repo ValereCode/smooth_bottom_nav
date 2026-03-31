@@ -54,12 +54,10 @@ class _SmoothBottomNavBarState extends State<SmoothBottomNavBar>
     with SingleTickerProviderStateMixin {
   late AnimationController _controller;
   late Animation<double> _scaleAnim;
-  int _previousIndex = 0;
 
   @override
   void initState() {
     super.initState();
-    _previousIndex = widget.currentIndex;
     _controller = AnimationController(
       vsync: this,
       duration: widget.theme.animationDuration,
@@ -75,7 +73,6 @@ class _SmoothBottomNavBarState extends State<SmoothBottomNavBar>
   void didUpdateWidget(SmoothBottomNavBar oldWidget) {
     super.didUpdateWidget(oldWidget);
     if (oldWidget.currentIndex != widget.currentIndex) {
-      _previousIndex = oldWidget.currentIndex;
       _controller.forward(from: 0);
     }
   }
