@@ -3,7 +3,7 @@ description: >
   A highly customizable Flutter bottom navigation bar with smooth pill indicator,
   badge support, avatar items, and beautiful animations.
 version: 0.1.0
-homepage: https://github.com/yourname/smooth_bottom_nav
+homepage: https://github.com/ValereCode/smooth_bottom_nav
 
 environment:
   sdk: ">=3.0.0 <4.0.0"
