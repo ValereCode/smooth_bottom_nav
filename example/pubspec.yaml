@@ -1,0 +1,16 @@
+name: smooth_bottom_nav_example
+description: Example app for smooth_bottom_nav package.
+version: 1.0.0
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+  flutter: ">=3.10.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  smooth_bottom_nav:
+    path: ../
+
+flutter:
+  uses-material-design: true
